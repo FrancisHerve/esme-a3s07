@@ -1,2 +1,1 @@
-FIXME: Please place here the detailed instructions for using this build configuration.
-They will be shown to the users when they set up their builds via TEMPLATECONF.
+Build configuration for ESME a3s07 Raspberry Pi Zero W image (rpi-test-image).
